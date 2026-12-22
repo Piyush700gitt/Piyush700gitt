@@ -1,9 +1,9 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Piyush%20Shrivastava&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=Generative%20AI%20Enthusiast&descAlignY=55" alt="Piyush Shrivastava, Generative AI Enthusiast" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Piyush%20Shrivastava&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=ML%20%E2%80%A2%20DL%20%E2%80%A2%20NLP%20%E2%80%A2%20GenAI%20Enthusiast&descSize=20&descAlignY=57" alt="Piyush Shrivastava, ML, DL, NLP and GenAI Enthusiast" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Generative+AI+Enthusiast;Exploring+Agentic+AI;ML+%E2%9C%93+Deep+Learning+%E2%9C%93+NLP+%E2%9C%93;Building+Real-World+AI+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=ML+%7C+DL+%7C+NLP+%7C+GenAI+Enthusiast;Exploring+Agentic+AI;ML+%E2%9C%93+Deep+Learning+%E2%9C%93+NLP+%E2%9C%93;Building+Real-World+AI+Projects" alt="Typing SVG" />
 </p>
 
 <p align="center">
