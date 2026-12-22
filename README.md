@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hey there! 👋 I'm Piyush Shrivastava
 
-<!--
-**Piyush700gitt/Piyush700gitt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Machine Learning Engineer | B.Tech IT Student
 
-Here are some ideas to get you started:
+I'm a third-year B.Tech Information Technology student passionate about building practical solutions using Machine Learning, Deep Learning and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 🎓 Currently pursuing B.Tech in Information Technology.
+- 🤖 Interested in Machine Learning, Deep Learning, NLP and Generative AI.
+- 💻 Practising Data Structures and Algorithms.
+- 📊 Building real-world ML and AI projects.
+- 🌱 Currently exploring Deep Learning architectures and Generative AI.
+
+### 🛠️ Tech Stack
+
+- **Languages:** Python, C++
+- **Machine Learning:** NumPy, Pandas, Scikit-learn
+- **Deep Learning:** ANN, CNN, TensorFlow, Keras
+- **NLP:** NLTK, Gensim, Word2Vec
+- **Tools:** Git, GitHub, Jupyter Notebook, VS Code
+- **Deployment:** Streamlit, Flask
