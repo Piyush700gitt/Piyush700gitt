@@ -104,46 +104,57 @@ An NLP-focused project involving Kindle book reviews and text analysis to extrac
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Piyush700gitt&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Piyush700gitt\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics"/>
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Piyush700gitt&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Piyush700gitt\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Piyush700gitt&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Piyush700gitt&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Piyush700gitt&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Piyush700gitt\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Piyush700gitt&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Piyush700gitt&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Piyush700gitt\&theme=tokyo-night\&hide_border=true)" alt="Contribution Graph"/>
-\</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Piyush700gitt&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+</p>
 
 ## 🧩 LeetCode Journey
 
-\<p align="center">
-&#x20; \<a href="[https://leetcode.com/u/Piyushshrivastava2005/](https://leetcode.com/u/Piyushshrivastava2005/)">
-&#x20;   \<img src="[https://leetcard.jacoblin.cool/Piyushshrivastava2005?theme=dark&font=Baloo&ext=heatmap](https://leetcard.jacoblin.cool/Piyushshrivastava2005?theme=dark\&font=Baloo\&ext=heatmap)" alt="LeetCode Statistics"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://leetcode.com/u/Piyushshrivastava2005/">
+    <img src="https://leetcard.jacoblin.cool/Piyushshrivastava2005?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Statistics" />
+  </a>
+</p>
 
-- 💻 Solved **400+ coding problems**.
+- 💻 Solved 400+ coding problems.
 - 📚 Practising Data Structures and Algorithms.
-- 🎯 Continuously improving problem-solving skills.
+- 🎯 Continuously improving my problem-solving skills.
 
-🔗 [**Visit My LeetCode Profile**](https://leetcode.com/u/Piyushshrivastava2005/)
+🔗 [Visit my LeetCode profile](https://leetcode.com/u/Piyushshrivastava2005/)
 
 ## 🤝 Let's Connect
 
-\<p align="center">   \<a href="[https://github.com/Piyush700gitt](https://github.com/Piyush700gitt)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/piyush-shrivastava-985482324/](https://www.linkedin.com/in/piyush-shrivastava-985482324/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://leetcode.com/u/Piyushshrivastava2005/](https://leetcode.com/u/Piyushshrivastava2005/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/Piyush700gitt">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/piyush-shrivastava-985482324/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/Piyushshrivastava2005/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+</p>
 
 ## ⚡ A Little More About Me
 
 - 🧠 I enjoy understanding the mathematics and logic behind ML algorithms.
 - 🐛 Debugging is just another way of learning.
-- ☕ Chai, code and a challenging problem make a perfect combination.
-- 🚀 Curious about the future of Artificial Intelligence.
+- ☕ Chai, code, and a challenging problem make a perfect combination.
+- 🚀 I'm curious about the future of Artificial Intelligence.
 
----
-
-\<p align="center">   \<b>Thanks for visiting my profile!\</b>   \<br/>   Let's learn, build and grow together. 🚀 \</p>
+<p align="center">
+  <b>Thanks for visiting my profile!</b><br />
+  Let's learn, build, and grow together. 🚀
+</p>
