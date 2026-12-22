@@ -1,10 +1,12 @@
-\<h1 align="center">Hey there! 👋 I'm Piyush Shrivastava\</h1>
+<h1 align="center">Hey there! 👋 I'm Piyush Shrivastava</h1>
 
-\<h3 align="center">Aspiring AI/ML Engineer | Deep Learning & NLP Enthusiast\</h3>
+<h3 align="center">
+  Aspiring AI/ML Engineer | Deep Learning & NLP Enthusiast
+</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Machine+Learning+Enthusiast;Exploring+Deep+Learning+%26+NLP;Interested+in+Generative+AI;Exploring+Agentic+AI;Building+Real-World+AI+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Machine+Learning+Enthusiast;Exploring+Deep+Learning+%26+NLP;Interested+in+Generative+AI;Exploring+Agentic+AI;Building+Real-World+AI+Projects)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Machine+Learning+Enthusiast;Exploring+Deep+Learning+and+NLP;Interested+in+Generative+AI;Exploring+Agentic+AI;Building+Real-World+AI+Projects" alt="Typing SVG" />
+</p>
 
 ---
 
