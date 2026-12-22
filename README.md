@@ -66,11 +66,11 @@ flowchart LR
 
 | Project | What it does | Built with |
 |---|---|---|
-| 📩 **SMS Spam Classification** | Classifies messages as spam or legitimate using Word2Vec and Average Word2Vec | Python, NLTK, Gensim, Scikit-learn |
-| 📚 **Kindle Review System** | Analyses Kindle book reviews to extract insights from feedback | Python, NLP, Pandas |
-| 📉 **Customer Churn Prediction** | Predicts churn; final Gradient Boosting model deployed on Streamlit | Python, Scikit-learn, Streamlit |
 | 🛒 **Retail Demand Forecaster** | Forecasts sales across multiple stores with time-based features | Python, Pandas, NumPy |
+| 📉 **Customer Churn Prediction** | Predicts churn; final Gradient Boosting model deployed on Streamlit | Python, Scikit-learn, Streamlit |
+| 📚 **Kindle Review System** | Analyses Kindle book reviews to extract insights from feedback | Python, NLP, Pandas |
 | 🔥 **Forest Fire Prediction** | Predicts fire-related outcomes from weather data (Algerian dataset) | Python, Ridge Regression, Flask |
+| 📩 **SMS Spam Classification** | Classifies messages as spam or legitimate using Word2Vec and Average Word2Vec | Python, NLTK, Gensim, Scikit-learn |
 
 ## 📊 GitHub Statistics
 
